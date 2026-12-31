@@ -1,0 +1,55 @@
+{
+  "baseline": {
+    "anonymized_sample": [
+      "Hi, my name is Jamie Reed and looking for a birthday gift for my sister who loves gardening. Call me on (555) 555-0160. I live in Houston and I am 24 years old. I work at Generic Industries. I was born on 06/19/1958.",
+      "Hi, my name is Robin Walker and my car makes a rattling noise when I brake. Reach me at jordan.lane@example.org. Call me on (555) 555-0163. I live in Austin and I am 35 years old. I work at Generic Industries.",
+      "Hi, my name is Morgan Walker and my car makes a rattling noise when I brake. Reach me at marcus dot rossi at example dot com. My address is 9364 Elm Avenue."
+    ],
+    "detection_precision": 0.9828675747788232,
+    "detection_recall": 0.9436429823378725,
+    "false_negatives": 418,
+    "false_positives": 122,
+    "identifiable_instances": 7242,
+    "keyword_retention": 1.0,
+    "missed_by_form": {
+      "lowercase": 163,
+      "obfuscated": 104,
+      "spelled": 62,
+      "tricky": 89
+    },
+    "non_identifier_token_retention": 0.996901121304791,
+    "records": 2000,
+    "remediated_instances": 6807,
+    "remediation_recall": 0.93993371996686,
+    "residual_risk_after": 0.0339798307225798,
+    "residual_risk_before": 0.8189603805541992,
+    "ring_fence_admitted": false,
+    "ring_fence_reason": "residual risk 3.3980% exceeds 1% bar; not admitted",
+    "true_positives": 6999
+  },
+  "second_sweep": {
+    "anonymized_sample": [
+      "Hi, my name is Jamie Reed and looking for a birthday gift for my sister who loves gardening. Call me on (555) 555-0160. I live in Houston and I am 24 years old. I work at Generic Industries. I was born on 06/19/1958.",
+      "Hi, my name is Robin Walker and my car makes a rattling noise when I brake. Reach me at jordan.lane@example.org. Call me on (555) 555-0163. I live in Austin and I am 35 years old. I work at Generic Industries.",
+      "Hi, my name is Morgan Walker and my car makes a rattling noise when I brake. Reach me at jordan.cole@example.org. My address is 9651 Elm Avenue."
+    ],
+    "detection_precision": 0.9836241610738256,
+    "detection_recall": 0.9880005393016045,
+    "false_negatives": 89,
+    "false_positives": 122,
+    "identifiable_instances": 7242,
+    "keyword_retention": 1.0,
+    "missed_by_form": {
+      "tricky": 89
+    },
+    "non_identifier_token_retention": 0.996901121304791,
+    "records": 2000,
+    "remediated_instances": 7145,
+    "remediation_recall": 0.9866059099696216,
+    "residual_risk_after": 0.005860651728958895,
+    "residual_risk_before": 0.8189603805541992,
+    "ring_fence_admitted": true,
+    "ring_fence_reason": "admitted",
+    "true_positives": 7328
+  }
+}
